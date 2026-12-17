@@ -9,7 +9,7 @@ fenster = pygame.display.set_mode(RESOLUTION)
 
 #Player
 w, h = 200, 200
-player = pygame.Rect(WIDTH//2-w//2, HEIGHT//2-h//2, w, h)
+player = pygame.Rect((WIDTH//2-w)//2, (HEIGHT-h)//2, w, h)
 
 
 # Game loop
